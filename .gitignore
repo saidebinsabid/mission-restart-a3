@@ -13,13 +13,10 @@ dist-ssr
 
 # Editor / OS
 .DS_Store
-.env
-.env.local
-.env.production
-.vscode/*
 !.vscode/extensions.json
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+config.bat
